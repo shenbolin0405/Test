@@ -1,0 +1,36 @@
+#thresholds.toml
+# 5G高负荷扩容标准门限
+# 格式:
+# band: 频段
+# tr_type: 天线类型 ('64TR', '32TR', '8TR', 'Any')
+# traffic: 下行流量门限 (GB)
+# prb: 下行PRB利用率门限 (%)
+# users: 日均用户数门限
+
+[[thresholds]]
+band = "3.5G"
+tr_type = "64TR"
+traffic = 70
+prb = 90
+users = 200
+
+[[thresholds]]
+band = "3.5G"
+tr_type = "32TR"
+traffic = 56
+prb = 90
+users = 160
+
+[[thresholds]]
+band = "3.5G"
+tr_type = "8TR"
+traffic = 35
+prb = 90
+users = 100
+
+[[thresholds]]
+band = "2.1G"
+tr_type = "Any"
+traffic = 8
+prb = 90
+users = 50
